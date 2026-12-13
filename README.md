@@ -21,3 +21,8 @@
 [עורך דין סכסוכים עסקיים: סכסוך בין שותפים, בעלי מניות, ספקים ולקוחות](https://kobibell.com/sichsuchim-iskiyim.html)
 [פינוי דייר מוגן: עילות הפינוי בסעיף 131 לחוק הגנת הדייר](https://kobibell.com/sheela-pinui-dayar-mugan.html)
 [הפרת חוזה: אכיפה, ביטול והשבה ופיצויים לפי חוק החוזים](https://kobibell.com/hafarat-choze.html)
+
+
+- [משכנתא שלא אושרה אחרי החתימה על חוזה מכר דירה](https://kobibell.com/mashkanta-lo-ushra-acharei-chatima-chozeh-mechira.html)
+- - [סכסוך עם אגודה שיתופית: בוררות סטטוטורית או הסכמית](https://kobibell.com/sichsuch-im-aguda-shitufit-borerut.html)
+  
