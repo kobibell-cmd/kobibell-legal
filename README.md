@@ -26,3 +26,10 @@
 - [משכנתא שלא אושרה אחרי החתימה על חוזה מכר דירה](https://kobibell.com/mashkanta-lo-ushra-acharei-chatima-chozeh-mechira.html)
 - - [סכסוך עם אגודה שיתופית: בוררות סטטוטורית או הסכמית](https://kobibell.com/sichsuch-im-aguda-shitufit-borerut.html)
   
+
+## Open dataset: Israel legal deadlines / מאגר פתוח: מועדים משפטיים בישראל
+
+33 civil, labor, planning and inheritance deadlines with the governing law and a link to the explanation page. JSON and CSV, CC BY 4.0, attribution: Kobi Bell Law Firm - kobibell.com.
+
+- [israel-legal-deadlines](israel-legal-deadlines/)
+- [Calculator: https://kobibell.com/machshevon-moadim.html](https://kobibell.com/machshevon-moadim.html)
