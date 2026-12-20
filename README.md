@@ -33,3 +33,20 @@
 
 - [israel-legal-deadlines](israel-legal-deadlines/)
 - [Calculator: https://kobibell.com/machshevon-moadim.html](https://kobibell.com/machshevon-moadim.html)
+
+
+## מאמרים חדשים, שבוע 14.12.2026 עד 20.12.2026
+
+- רישיון עסק זמני: מה ההיתר הזמני מתיר, עד מתי הוא תקף ומה עושים כשהבקשה מתעכבת: https://kobibell.com/rishayon-asak-zmani-heter-zmani.html
+- - ביטול חוזה מכר דירה בשל איחור בתשלום: מתי הביטול אינו תקף: https://kobibell.com/bitul-choze-mecher-dira-ichur-betashlum.html
+  - - הסכם שותפות בדירה: מה כותבים כששניים קונים דירה יחד: https://kobibell.com/heskem-shutfut-bedira.html
+    - - פדיון חופשה: מה קורה לימי חופשה שלא נוצלו בסוף השנה: https://kobibell.com/pidyon-chufsha-sof-hashana.html
+      - - היוון נחלה במושב: מה רוכשים בחלקת המגורים, מה נדרש מראש ומה משתנה בחוזה: https://kobibell.com/heviun-nachala-bemoshav-rechishat-zchuyot-chelkat-megurim.html
+        - - הלוואת בלון בקניית דירה מקבלן: מה הבנק מגביל ומה בודקים בחוזה: https://kobibell.com/halvaat-balon-bekniyat-dira-mekablan.html
+          - - דמי שימוש בנכס משותף: מתי שותף שגר בו לבדו חייב לשלם לשאר הבעלים: https://kobibell.com/dmei-shimush-nechas-meshutaf-shutaf-sheggar-levado.html
+            - - היוון חכירה לדורות בדירה בעיר: ההבדל בין היוון לחידוש יובל ומה בודקים לפני הבקשה: https://kobibell.com/heviun-chakira-ledorot-mehuvan-yovel.html
+              - - הסכם הלוואה בין בני משפחה: הלוואה או מתנה ומה כותבים בו: https://kobibell.com/halvaa-bein-bnei-mishpacha.html
+                - - מכירת דירה שהתקבלה במתנה: תקופת הצינון, מס שבח ומה נחשב מתנה: https://kobibell.com/mechirat-dira-shehetkabla-bematana.html
+                  - - חובות בירושה: האם להסתלק ומתי היורש חב מכיסו: https://kobibell.com/chovot-biyerusha-histalkut-achrayut-yorshim.html
+                    - - תוספת שטח בפינוי בינוי: אחידה או יחסית ומה ממתין לעליון: https://kobibell.com/tosefet-shetach-bepinui-binui.html
+                      - 
