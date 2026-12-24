@@ -50,3 +50,5 @@
                   - - חובות בירושה: האם להסתלק ומתי היורש חב מכיסו: https://kobibell.com/chovot-biyerusha-histalkut-achrayut-yorshim.html
                     - - תוספת שטח בפינוי בינוי: אחידה או יחסית ומה ממתין לעליון: https://kobibell.com/tosefet-shetach-bepinui-binui.html
                       - 
+
+- [Which law governs an estate with an Israeli link](israel-estates-conflict-of-law/): sections 136 to 142 of the Succession Law as a table (CSV, CC BY 4.0).
