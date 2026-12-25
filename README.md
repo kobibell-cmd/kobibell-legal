@@ -52,3 +52,4 @@
                       - 
 
 - [Which law governs an estate with an Israeli link](israel-estates-conflict-of-law/): sections 136 to 142 of the Succession Law as a table (CSV, CC BY 4.0).
+- [Terms in an Israeli land registry extract](israel-land-registry-terms/): nesach tabu entries in Hebrew and English (CSV, CC BY 4.0).
