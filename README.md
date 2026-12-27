@@ -53,3 +53,18 @@
 
 - [Which law governs an estate with an Israeli link](israel-estates-conflict-of-law/): sections 136 to 142 of the Succession Law as a table (CSV, CC BY 4.0).
 - [Terms in an Israeli land registry extract](israel-land-registry-terms/): nesach tabu entries in Hebrew and English (CSV, CC BY 4.0).
+
+
+## מאמרים חדשים, 21.12.2026 עד 27.12.2026
+
+- [היטל השבחה בתמ״א 38: העליון קבע איך מחשבים את הפטור](https://kobibell.com/hetel-hashbacha-tama-38-pator-elyon.html)
+- - [הסכם אי תחרות בין חברות: מתי הוא תקף ומתי הוא הסדר כובל ובטל](https://kobibell.com/heskem-ee-tacharut-bein-chevrot.html)
+  - - [קדם משפט: מה קורה בדיון, איך מתכוננים אליו ומה יכול להיקבע בו](https://kobibell.com/kdam-mishpat.html)
+    - - [דמי מחלה: כמה משלמים על כל יום ומה עושים כשלא משלמים](https://kobibell.com/dmei-machala-kama-meshalmim.html)
+      - - [זיוף צוואה: איך מוכיחים חתימה מזויפת ומה העונש](https://kobibell.com/ziyuf-tzavaa.html)
+        - - [זכות סירוב ראשונה: מתי היא קמה ומה עושים כשמדלגים עליה](https://kobibell.com/zchut-seruv-rishona.html)
+          - - [עובדת משק בית: זכויות, דמי חופשה, הבראה, מחלה ופנסיה](https://kobibell.com/zchuyot-ovedet-meshek-bayit.html)
+            - - [ירושת נחלה במושב: מי מקבל את המשק ומה מגיע לאחים](https://kobibell.com/yerushat-nachala-bemoshav-mi-mekabel-et-hameshek.html)
+              - - [דילול מניות בחברה פרטית: מתי הקצאה לשותף חדש מותרת ומתי היא קיפוח](https://kobibell.com/dilul-menayot-bechevra-pratit-hakzaa-kipuach.html)
+                - - [עיכוב ביצוע פסק דין כספי: מתי אפשר לא לשלם עד ההכרעה בערעור](https://kobibell.com/ikuv-bitzua-psak-din-kaspi.html)
+                  - 
