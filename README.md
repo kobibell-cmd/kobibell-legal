@@ -68,3 +68,4 @@
               - - [דילול מניות בחברה פרטית: מתי הקצאה לשותף חדש מותרת ומתי היא קיפוח](https://kobibell.com/dilul-menayot-bechevra-pratit-hakzaa-kipuach.html)
                 - - [עיכוב ביצוע פסק דין כספי: מתי אפשר לא לשלם עד ההכרעה בערעור](https://kobibell.com/ikuv-bitzua-psak-din-kaspi.html)
                   - 
+- [Resignation that counts as dismissal for severance pay](israel-resignation-severance-grounds/table.csv): grounds, statute section and main condition.
